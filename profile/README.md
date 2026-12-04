@@ -17,7 +17,7 @@ Und falls du Scrum Masterin oder Fullstack-Entwickler bist, dann bewerben wir un
 
 ---
 
-## aktuelle Jobs (zuletzt aktualisiert: 2026-12-03, 07:14)
+## aktuelle Jobs (zuletzt aktualisiert: 2026-12-04, 07:06)
 
 ### Senior Sales & Business Development Manager – Software & AI (w/m/d)
 
