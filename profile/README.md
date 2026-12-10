@@ -17,7 +17,18 @@ Und falls du Scrum Masterin oder Fullstack-Entwickler bist, dann bewerben wir un
 
 ---
 
-## aktuelle Jobs (zuletzt aktualisiert: 2026-12-09, 07:07)
+## aktuelle Jobs (zuletzt aktualisiert: 2026-12-10, 07:08)
+
+### Platform Engineer (w/m/d)
+
+- **Wo?** Fürth, Deutschland
+- **Wer?** mit Berufserfahrung
+- **Wie?** Festanstellung in Vollzeit
+- **Wie genau?** flexibles Arbeiten von Zuhause aus möglich
+- **Was? (automatisch gekürzt)** DAS IST DEINE ROLLE: Du verantwortest als Senior DevOps Engineer unsere Kubernetes-Plattform über mehrere Cluster hinweg, von der Architektur bis zur Störungsbehebung. Alles, was dort läuft, beschreibst du per GitOps: Flux, Helm und Kustomize sind dein tägliches Werkzeug. ...
+- **Was jetzt?** [Vollständige Beschreibung, alle Infos](https://brandad.softgarden.io/job/69279742) oder [direkt bewerben](https://jobdb.softgarden.de/jobdb/public/jobposting/applyonline/click?jp=69279742&ADP)
+
+---
 
 ### Senior Sales & Business Development Manager – Software & AI (w/m/d)
 
