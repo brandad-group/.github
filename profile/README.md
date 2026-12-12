@@ -17,7 +17,7 @@ Und falls du Scrum Masterin oder Fullstack-Entwickler bist, dann bewerben wir un
 
 ---
 
-## aktuelle Jobs (zuletzt aktualisiert: 2026-12-11, 07:08)
+## aktuelle Jobs (zuletzt aktualisiert: 2026-12-12, 07:06)
 
 ### Platform Engineer (w/m/d)
 
