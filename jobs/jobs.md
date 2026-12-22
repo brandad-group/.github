@@ -1,3 +1,14 @@
+### Scrum Master Trainee (w/m/d)
+
+- **Wo?** Fürth, Deutschland
+- **Wer?** mit Berufserfahrung
+- **Wie?** Festanstellung in Voll- oder Teilzeit
+- **Wie genau?** flexibles Arbeiten von Zuhause aus möglich
+- **Was? (automatisch gekürzt)** Du möchtest Teams dabei unterstützen, Verantwortung zu übernehmen, gut zusammenzuarbeiten und wirksam Wert für ihre Kunden zu schaffen? Dann bereiten wir dich gezielt darauf vor, die Scrum Mastery für ein eigenes Team zu übernehmen. ...
+- **Was jetzt?** [Vollständige Beschreibung, alle Infos](https://brandad.softgarden.io/job/67771662) oder [direkt bewerben](https://jobdb.softgarden.de/jobdb/public/jobposting/applyonline/click?jp=67771662&ADP)
+
+---
+
 ### Platform Engineer (w/m/d)
 
 - **Wo?** Fürth, Deutschland
@@ -50,28 +61,6 @@
 - **Wie genau?** flexibles Arbeiten von Zuhause aus möglich
 - **Was? (automatisch gekürzt)** DAS IST DEINE ROLLE: Als Systemadministrator (w/m/d) sorgst du dafür, dass unsere interne IT-Infrastruktur zuverlässig, sicher und zukunftsfähig aufgestellt ist. Ein besonderer Schwerpunkt deiner Rolle liegt auf der Informationssicherheit und unserem Informationssicherheitsmanagementsystem (ISMS). ...
 - **Was jetzt?** [Vollständige Beschreibung, alle Infos](https://brandad.softgarden.io/job/67978952) oder [direkt bewerben](https://jobdb.softgarden.de/jobdb/public/jobposting/applyonline/click?jp=67978952&ADP)
-
----
-
-### Scrum Master Trainee (w/m/d)
-
-- **Wo?** Fürth, Deutschland
-- **Wer?** mit Berufserfahrung
-- **Wie?** Festanstellung in Voll- oder Teilzeit
-- **Wie genau?** flexibles Arbeiten von Zuhause aus möglich
-- **Was? (automatisch gekürzt)** Du möchtest Teams dabei unterstützen, Verantwortung zu übernehmen, gut zusammenzuarbeiten und wirksam Wert für ihre Kunden zu schaffen? Dann bereiten wir dich gezielt darauf vor, die Scrum Mastery für ein eigenes Team zu übernehmen. ...
-- **Was jetzt?** [Vollständige Beschreibung, alle Infos](https://brandad.softgarden.io/job/67771662) oder [direkt bewerben](https://jobdb.softgarden.de/jobdb/public/jobposting/applyonline/click?jp=67771662&ADP)
-
----
-
-### Softwareentwickler (w/m/d) - Frontend mit UX-Erfahrung
-
-- **Wo?** Fürth, Deutschland
-- **Wer?** mit Berufserfahrung
-- **Wie?** Festanstellung in Vollzeit
-- **Wie genau?** flexibles Arbeiten von Zuhause aus möglich
-- **Was? (automatisch gekürzt)** DAFÜR BRAUCHEN WIR DICH: Wir erklären dir als Frontend-Entwicklerin bzw. Frontend-Entwickler ganz sicher nicht, wie du deinen Job machen sollst. ...
-- **Was jetzt?** [Vollständige Beschreibung, alle Infos](https://brandad.softgarden.io/job/66466263) oder [direkt bewerben](https://jobdb.softgarden.de/jobdb/public/jobposting/applyonline/click?jp=66466263&ADP)
 
 ---
 
