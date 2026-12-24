@@ -1,3 +1,14 @@
+### Junior Scrum Master (w/m/d)
+
+- **Wo?** Fürth, Deutschland
+- **Wer?** mit Berufserfahrung
+- **Wie?** Festanstellung in Voll- oder Teilzeit
+- **Wie genau?** flexibles Arbeiten von Zuhause aus möglich
+- **Was? (automatisch gekürzt)** Du möchtest Menschen und Teams weiterentwickeln, Zusammenarbeit aktiv gestalten und in eine laterale Führungsrolle hineinwachsen? Du hast bereits berufliche Erfahrungen gesammelt, eigenständig Gruppen angeleitet oder moderiert und möchtest den nächsten Schritt in deiner persönlichen und beruflichen Entwicklung gehen? ...
+- **Was jetzt?** [Vollständige Beschreibung, alle Infos](https://brandad.softgarden.io/job/69599463) oder [direkt bewerben](https://jobdb.softgarden.de/jobdb/public/jobposting/applyonline/click?jp=69599463&ADP)
+
+---
+
 ### Scrum Master Trainee (w/m/d)
 
 - **Wo?** Fürth, Deutschland
@@ -20,17 +31,6 @@
 
 ---
 
-### Senior Sales & Business Development Manager – Software & AI (w/m/d)
-
-- **Wo?** Fürth, Deutschland
-- **Wer?** mit Berufserfahrung
-- **Wie?** Festanstellung in Vollzeit
-- **Wie genau?** flexibles Arbeiten von Zuhause aus möglich
-- **Was? (automatisch gekürzt)** Und bei dieser Stelle meinen wir das ziemlich wörtlich: Unser Vertrieb ist kein fertiges System, das du übernimmst. Du baust es mit uns auf. ...
-- **Was jetzt?** [Vollständige Beschreibung, alle Infos](https://brandad.softgarden.io/job/67887747) oder [direkt bewerben](https://jobdb.softgarden.de/jobdb/public/jobposting/applyonline/click?jp=67887747&ADP)
-
----
-
 ### Fullstack Entwickler Backend (w/m/d) - AI-Native Software Engineering 
 
 - **Wo?** Fürth, Deutschland
@@ -39,17 +39,6 @@
 - **Wie genau?** flexibles Arbeiten von Zuhause aus möglich
 - **Was? (automatisch gekürzt)** DAFÜR BRAUCHEN WIR DICH Wir suchen Entwicklerinnen und Entwickler, die die Zukunft der Softwareentwicklung aktiv mitgestalten wollen: mit gelebter Erfahrung in Agentic Coding und modernen KI-Workflows, nicht nur mit der Bereitschaft, sie irgendwann mal auszuprobieren. Dabei erklären wir dir nicht, wie du deinen Job machen sollst – weder hier noch später, wenn du bei uns startest. ...
 - **Was jetzt?** [Vollständige Beschreibung, alle Infos](https://brandad.softgarden.io/job/66715143) oder [direkt bewerben](https://jobdb.softgarden.de/jobdb/public/jobposting/applyonline/click?jp=66715143&ADP)
-
----
-
-### DevOps Engineer (w/m/d)
-
-- **Wo?** Fürth, Deutschland
-- **Wer?** mit Berufserfahrung
-- **Wie?** Festanstellung in Vollzeit
-- **Wie genau?** flexibles Arbeiten von Zuhause aus möglich
-- **Was? (automatisch gekürzt)** DAS IST DEINE ROLLE: Die Anwendungen, die du betreust, laufen im Kundeneinsatz: Genau dafür übernimmst du die Verantwortung. Du sorgst dafür, dass diese Systeme stabil, sicher und ohne unnötige Überraschungen funktionieren. ...
-- **Was jetzt?** [Vollständige Beschreibung, alle Infos](https://brandad.softgarden.io/job/67668207) oder [direkt bewerben](https://jobdb.softgarden.de/jobdb/public/jobposting/applyonline/click?jp=67668207&ADP)
 
 ---
 
@@ -75,17 +64,6 @@
 
 ---
 
-### Softwareentwickler (w/m/d) - Backend
-
-- **Wo?** Fürth, Deutschland
-- **Wer?** mit Berufserfahrung
-- **Wie?** Festanstellung in Vollzeit
-- **Wie genau?** flexibles Arbeiten von Zuhause aus möglich
-- **Was? (automatisch gekürzt)** DIESE AUFGABENFELDER WARTEN AUF DICH:  Du entwickelst neue Produktfeatures und treibst die Verbesserung der Architektur unserer Microservices voran. Im Vorfeld der Sprints analysierst und beurteilst du User Stories. ...
-- **Was jetzt?** [Vollständige Beschreibung, alle Infos](https://brandad.softgarden.io/job/14638203) oder [direkt bewerben](https://jobdb.softgarden.de/jobdb/public/jobposting/applyonline/click?jp=14638203&ADP)
-
----
-
 ### Technischer Projektmanager im MarTech-Umfeld  (w/m/d)
 
 - **Wo?** Fürth, Deutschland
@@ -94,17 +72,6 @@
 - **Wie genau?** flexibles Arbeiten von Zuhause aus möglich
 - **Was? (automatisch gekürzt)** DAS IST DEINE ROLLE: Als "Koordinator" fühlst du dich dem erfolgreichen Ablauf technischer MarTech-Projekte verpflichtet und setzt deinen Fokus auf die technische Umsetzung sowie die Zusammenarbeit zwischen Kunden, Fachbereichen und Entwicklungsteams. Ergänzend sorgst du im Support für eine zuverlässige Betreuung der eingesetzten Lösungen, koordinierst technische Anfragen und treibst dere nachhaltige Optimierung voran. ...
 - **Was jetzt?** [Vollständige Beschreibung, alle Infos](https://brandad.softgarden.io/job/66139643) oder [direkt bewerben](https://jobdb.softgarden.de/jobdb/public/jobposting/applyonline/click?jp=66139643&ADP)
-
----
-
-### Senior Scrum Master/Agile Coach (w/m/d)
-
-- **Wo?** Fürth, Deutschland
-- **Wer?** mit Berufserfahrung
-- **Wie?** Festanstellung in Voll- oder Teilzeit
-- **Wie genau?** flexibles Arbeiten von Zuhause aus möglich
-- **Was? (automatisch gekürzt)** DAS IST DEINE ROLLE: Den Job als Scrum Master/Agile Coach müssen wir dir nicht erklären, deine Rolle kennst du selbst am besten. DAS IST DEIN UMFELD:  Du begleitest genau ein Software-Entwicklungsteam auf seinem Weg, so dass du den Fokus auf das Team halten kannst und auch genug Zeit hast, innerhalb des Unternehmens Dein Umfeld mitzugestalten. ...
-- **Was jetzt?** [Vollständige Beschreibung, alle Infos](https://brandad.softgarden.io/job/14636793) oder [direkt bewerben](https://jobdb.softgarden.de/jobdb/public/jobposting/applyonline/click?jp=14636793&ADP)
 
 ---
 
