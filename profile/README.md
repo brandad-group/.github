@@ -17,7 +17,7 @@ Und falls du Scrum Masterin oder Fullstack-Entwickler bist, dann bewerben wir un
 
 ---
 
-## aktuelle Jobs (zuletzt aktualisiert: 2026-12-27, 07:05)
+## aktuelle Jobs (zuletzt aktualisiert: 2026-12-28, 07:07)
 
 ### Junior Scrum Master (w/m/d)
 
